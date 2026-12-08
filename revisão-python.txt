@@ -1,0 +1,37 @@
+1. Instalação do Python no Linux?
+R = É nativo
+2. Organização do código-fonte em estruturas de programação?
+R = def
+3. Função na estrutura de repetição que permite trabalhar com índice e valor do índice?
+R = enumerate()
+4. Identificação de erros de exceção
+R = documentação de exceções embutidas na biblioteca padrão
+5. Diferentes modelos conceituais de programação?
+R = paradigma
+6. x = "123"
+y = 123
+z = 123.4
+R = str, int float
+7. serviços HTTP e comunicação com clientes
+R = Aplicação Web
+8. Representações de elementos?
+R = objetos
+9. Classe que trabalha com criação e captura de falhas personalizadas?
+R = Exception
+10. Encapsulamento de informações de funcionamento das estruturas de programas?
+R = "docstring"
+11. permitir que o terminal localize a programação de qualquer diretório?
+R = instalador do interpretador na variável de ambiente
+12. roda script no terminal de ponta a ponta e depois, pausa a aplicação na linha da fórmula e avança linha por linha?
+R = execução direta e depuração interativa
+13. Biblioteca que gerencia caminho, pastas e arquivos
+R = biblioteca os
+14. (Linux) comando de configuração de permissão do sistema?
+R = cmd + x
+
+
+
+
+
+
+
