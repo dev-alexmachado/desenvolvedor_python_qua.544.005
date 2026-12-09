@@ -28,6 +28,39 @@ R = execução direta e depuração interativa
 R = biblioteca os
 14. (Linux) comando de configuração de permissão do sistema?
 R = cmd + x
+15. Para o desenvolvedor ajustar o pacote de bibliotecas isolado ao projeto da interface?
+R = selecionar o executável localizado dentro do ambiente virtual
+16. Relação de derivação estrutural e reaproveitamento de código?
+R = Herança
+17. Biblioteca padrão de interfaces gráficas
+R = Tk
+18. protocolo HTTP, JSON
+R = Aplicação Web (Back-end/API)
+19. Forçar pausa do programa em linha específica
+R = breakpoint
+20. estrutura de dados imutável
+R = tupla
+21. recomendação de isolamento pela interface de desenvolvimento
+R = risco de falhas críticas caso as dependências nativas fossem sobrescritas
+22. correção de comportamento de retenção de estado do argumento padrão e criação de estrutura independente a cada chamada
+R = substituir lista vazia por None
+23. varredura de hierarquia, estrutura de programação, volume de dados com nível de profundidade desconhecido
+R = recursividade
+24. identificar onde a saída de dados diverge do resultado esperado
+R = execução de testes automatizados em lotes
+25. chaves de autenticação de banco de dados
+R = variáveis de ambiente
+26. estabelecer conexão com o banco antes da transação e encerrar logo em seguida
+R = __enter__ e __exit__
+27. framework interno para padronizar a criação de microserviços / interceptação automática e modificação de classes na definição pelo interpretador
+R = execução de metaclasse customizada
+28. out of range
+R = definição breakpoint condicional dentro de uma laço de repetição
+29. módulo nativo abc, contrato de interface
+R = abstração
+30. Classe padrão da biblioteca nativa que manipula diretórios
+R = Path
+
 
 
 
