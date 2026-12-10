@@ -1,7 +1,7 @@
 # Link da avaliação do curso
 
 > [!IMPORTANT]
-> https://forms.cloud.microsoft/r/7tvWPRX5yt
+> **LINK INATIVO**
 > 
 > - Início: 15 horas
 > - Término: 16 horas
