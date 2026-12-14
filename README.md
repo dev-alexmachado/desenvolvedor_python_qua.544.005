@@ -11,3 +11,11 @@
 > **Senha de todos:**
 > 
 > 12345678
+
+## Instruções
+
+![passo01](passo01.jpg)
+
+![passo02](passo02.jpg)
+
+![passo03](passo03.jpg)
