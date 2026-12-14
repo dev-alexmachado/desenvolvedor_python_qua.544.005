@@ -1,10 +1,4 @@
-# Link da avaliação do curso
+# Link da avaliação de reação
 
 > [!IMPORTANT]
-> **LINK INATIVO**
-> 
-> - Início: 15 horas
-> - Término: 16 horas
-
-> [!NOTE]
-> Após terminar a prova, está liberado para ir para casa.
+> https://portaleducacao.sistemafibra.org.br/FrameHTML/web/app/edu/PortalEducacional/login/
